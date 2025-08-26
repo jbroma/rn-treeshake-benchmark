@@ -1,4 +1,4 @@
 [submodule "apps/Expensify"]
 	path = apps/Expensify
-	url = https://github.com/jbroma/ExpensifyApp.git
-	branch = with-repack
+	url = https://github.com/callstack-internal/Expensify-App.git
+	branch = ft/repack
